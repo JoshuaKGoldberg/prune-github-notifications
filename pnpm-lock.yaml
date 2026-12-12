@@ -192,8 +192,8 @@ importers:
         specifier: ^0.3.2
         version: 0.3.4
       throttled-queue:
-        specifier: ^2.1.4
-        version: 2.1.4
+        specifier: ^4.0.0
+        version: 4.0.3
       zod:
         specifier: ^4.3.6
         version: 4.6.7
@@ -3992,6 +3992,10 @@ packages:
 
   throttled-queue@2.1.4:
     resolution: {integrity: sha512-YGdk8sdmr4ge3g+doFj/7RLF5kLM+Mi7DEciu9PHxnMJZMeVuZeTj31g4VE7ekUffx/IdbvrtOCiz62afg0mkg==}
+
+  throttled-queue@4.0.3:
+    resolution: {integrity: sha512-3MZwCAsctT8/ZYv6g6JlfGJYqs2vURdgbJ2oLLNUAY4kIRpm0vOfddRsy3TphONABObLEHC4jetEpxGUJbWbQQ==}
+    engines: {node: '>=18'}
 
   tinybench@6.2.5:
     resolution: {integrity: sha512-b/8GRMdnY4cqkfCLyaFpTGIv1qwfi3oT0mWaepwT++6Z/ZrYehNfZZ2JDKVLKGhNoEkS3IIB1ELtCT0XS5DtOA==}
@@ -8285,6 +8289,8 @@ snapshots:
   tapable@2.3.4: {}
 
   throttled-queue@2.1.4: {}
+
+  throttled-queue@4.0.3: {}
 
   tinybench@6.2.5: {}
 
