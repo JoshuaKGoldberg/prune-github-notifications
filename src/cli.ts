@@ -1,11 +1,11 @@
 import { parseStandardArgv } from "parse-standard-args";
 import * as z from "zod";
 
-import { formatFilters } from "./formatFilters.js";
-import { defaultOptions } from "./options.js";
-import { pruneGitHubNotifications } from "./pruneGitHubNotifications.js";
-import { resolveFilters } from "./resolveFilters.js";
-import { runInWatch } from "./runInWatch.js";
+import { formatFilters } from "./formatFilters.ts";
+import { defaultOptions } from "./options.ts";
+import { pruneGitHubNotifications } from "./pruneGitHubNotifications.ts";
+import { resolveFilters } from "./resolveFilters.ts";
+import { runInWatch } from "./runInWatch.ts";
 
 function regexes() {
 	return z.array(z.string()).transform((values, context) => {
