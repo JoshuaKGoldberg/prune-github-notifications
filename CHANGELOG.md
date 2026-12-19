@@ -1,5 +1,11 @@
 # Changelog
 
+## [0.17.0](https://github.com/JoshuaKGoldberg/prune-github-notifications/compare/0.16.1...0.17.0) (2026-12-19)
+
+### Features
+
+- use parse-standard-args for CLI parsing and friendly errors ([#792](https://github.com/JoshuaKGoldberg/prune-github-notifications/issues/792)) ([e760f47](https://github.com/JoshuaKGoldberg/prune-github-notifications/commit/e760f4712ef465077d52f6a7deac910b1e3087e8)), closes [#20](https://github.com/JoshuaKGoldberg/prune-github-notifications/issues/20)
+
 ## [0.16.1](https://github.com/JoshuaKGoldberg/prune-github-notifications/compare/0.16.0...0.16.1) (2026-11-24)
 
 ### Bug Fixes
