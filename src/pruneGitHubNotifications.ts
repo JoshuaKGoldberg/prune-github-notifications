@@ -1,6 +1,6 @@
 import debug from "debug";
 import { octokitFromAuth } from "octokit-from-auth";
-import throttledQueue from "throttled-queue";
+import { throttledQueue } from "throttled-queue";
 
 import { createAuthorFilter } from "./createAuthorFilter.ts";
 import { createLabelFilter } from "./createLabelFilter.ts";
@@ -14,12 +14,6 @@ import {
 } from "./types.ts";
 
 const log = debug("prune-github-notifications");
-
-type ThrottledQueue = (
-	maxRequestsPerInterval: number,
-	interval: number,
-	evenlySpaced?: boolean,
-) => <Return = unknown>(fn: () => Promise<Return> | Return) => Promise<Return>;
 
 export async function pruneGitHubNotifications({
 	auth,
@@ -38,12 +32,11 @@ export async function pruneGitHubNotifications({
 	const resolvedFilters = resolveFilters(filters);
 	const threadFilter = createThreadFilter(resolvedFilters);
 
-	// TODO: Why is the type not being friendly?
-	const throttle = (throttledQueue as unknown as ThrottledQueue)(
+	const throttle = throttledQueue({
+		interval: 1000,
 		// Each throttled function makes two requests
-		bandwidth / 2,
-		1000,
-	);
+		maxPerInterval: bandwidth / 2,
+	});
 
 	// URL details take a request per thread, so only look them up if needed
 	const filterByUrlDetails = async <Thread>(
