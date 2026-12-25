@@ -34,7 +34,7 @@
 	"dependencies": {
 		"debug": "^4.4.3",
 		"octokit-from-auth": "^0.3.2",
-		"parse-standard-args": "^0.6.0",
+		"parse-standard-args": "^0.7.0",
 		"throttled-queue": "^4.0.0",
 		"zod": "^4.3.6"
 	},
