@@ -1,5 +1,11 @@
 # Changelog
 
+## [0.17.2](https://github.com/JoshuaKGoldberg/prune-github-notifications/compare/0.17.1...0.17.2) (2026-12-25)
+
+### Bug Fixes
+
+- **deps:** update dependency parse-standard-args to ^0.7.0 ([#897](https://github.com/JoshuaKGoldberg/prune-github-notifications/issues/897)) ([f9fe76e](https://github.com/JoshuaKGoldberg/prune-github-notifications/commit/f9fe76eea2cfc4fb47c84e7582ea9c350842e5bf))
+
 ## [0.17.1](https://github.com/JoshuaKGoldberg/prune-github-notifications/compare/0.17.0...0.17.1) (2026-12-25)
 
 ### Bug Fixes
