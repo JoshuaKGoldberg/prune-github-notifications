@@ -1,5 +1,11 @@
 # Changelog
 
+## [0.17.1](https://github.com/JoshuaKGoldberg/prune-github-notifications/compare/0.17.0...0.17.1) (2026-12-25)
+
+### Bug Fixes
+
+- **deps:** update dependency throttled-queue to v4 ([#860](https://github.com/JoshuaKGoldberg/prune-github-notifications/issues/860)) ([8baea4e](https://github.com/JoshuaKGoldberg/prune-github-notifications/commit/8baea4ea40e30ecd210ba9bf4a399a3a211923cf))
+
 ## [0.17.0](https://github.com/JoshuaKGoldberg/prune-github-notifications/compare/0.16.1...0.17.0) (2026-12-19)
 
 ### Features
